@@ -28,7 +28,7 @@ Pedro Monteiro - Ciência da Computação | https://www.linkedin.com/in/pedro-mo
 Vitor Sousa - Ciência da Computação | https://www.linkedin.com/in/vitorguisousa/
 
 
-### Ideação
+## Ideação
 
 Dentro do tema macro foi escolhido o ponto focal: "Tecnologias voltadas para acessibilidade e inclusão" e "Mapas interativos de lugares do Recife". Essa escolha fez com que 
 o projeto caminhasse para "Mapas interativos de lugares do Recife", que foi o tema final para direcionar as pesquisas. Com isso, foram identificados alguns dados de extrema importância, como: 
@@ -38,12 +38,12 @@ o projeto caminhasse para "Mapas interativos de lugares do Recife", que foi o te
 - [Cerca de 74% dos deficientes visuais são analfabetos, não sabem ler Braille;](https://diariopcd.com.br/dia-mundial-do-braille-o-real-acesso-ao-sistema-no-brasil/)
 - [O Braille está passando por um fenômeno chamado de "desbrailização" devido à novas tecnologias assistivas, como: Leitores de tela](https://revistaarace.com.br/arace/pt_BR/article/view/2866)
 
-### O que é o projeto ?
+## O que é o projeto ?
 O **Recimap** é um mapa tátil voltado para pessoas cegas e de baixa visão, que contempla a paisagem da praça do [Marco-Zero](https://pt.wikipedia.org/wiki/Pra%C3%A7a_Rio_Branco_(Recife)), em Recife-PE. Nele contém, os quatro prédios principais da praça, foram impressos na impressora 3D, cada um com seu respectivo botão, contando sua história e algumas curiosidades sobre eles. A ideia dos prédios serem em alto relevo veio de um [mapa tátil em bronze](https://www.dreamstime.com/editorial-stock-image-view-bronze-cast-map-florence-italy-july-public-outdoor-iron-july-special-blind-people-image84603404) do centro histórico de Florença fica localizado na Piazza della Repubblica, bem no coração da cidade. 
 
-### Nosso diferencial
+## Nosso diferencial
 De todos os Projetos que pesquisamos nenhum tinha uma opção além do Braille, como principal ferramenta, para guiar o usuário, o Recimap tem botões de áudiodescrição, Braille como linguagem de apoio e miniaturas táteis para essas pessoas "enxergarem" os prédios com as mãos. Com isso, a utilização do nosso projeto se torna: intuitiva, uso independente e mais acessível do que os que estão disponíveis no mercado.
 
-### Manual de uso
+## Manual de uso
 Para checar o uso mais detalhado acesse o [Manual do usuário - Recimap](
 
