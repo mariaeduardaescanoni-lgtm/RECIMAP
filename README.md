@@ -45,5 +45,8 @@ O **Recimap** é um mapa tátil voltado para pessoas cegas e de baixa visão, qu
 De todos os Projetos que pesquisamos nenhum tinha uma opção além do Braille, como principal ferramenta, para guiar o usuário, o Recimap tem botões de áudiodescrição, Braille como linguagem de apoio e miniaturas táteis para essas pessoas "enxergarem" os prédios com as mãos. Com isso, a utilização do nosso projeto se torna: intuitiva, uso independente e mais acessível do que os que estão disponíveis no mercado.
 
 ## Manual de uso
-Para checar o uso mais detalhado acesse o [Manual do usuário - Recimap](
+Para checar o uso mais detalhado acesse o [Manual do usuário - Recimap](https://docs.google.com/document/d/1Rk9_qyew3NV3qEnYhYaJQJcGaW1NgyArdhaBtBwyFhc/edit?tab=t.0#heading=h.yuurlfd6ey1x)
+
+## Esquemático
+Aqui você encontrará a montagem do arduino e do código anexado neste repositório, além de entender a  lógica utilizada. Acesse o [Esquemático}(https://docs.google.com/document/d/1NEdHqC8ZRt5Iv4l8FGsPDe3l7hHgJ4ZvID_zZyIxflM/edit?tab=t.0#heading=h.unddvw1tzkwp)
 
