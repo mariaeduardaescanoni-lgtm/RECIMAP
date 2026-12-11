@@ -1,7 +1,7 @@
 # RECIMAP
 Acompanhe o projeto Recimap, uma ferramenta de turismo acessível para pessoas com deficiência visual.
 
-Esse projeto foi pensado e criado a partir do tema "Experienciando o Recife: o cidadão e o espaço público em um mundo figital", proposto na disciplina de Projetos. Foi desenvolvido por alunos e alunas do 1° período de Ciência da Computação e Design da CESAR School. Visite o nosso site: [Recimap](https://sites.google.com/cesar.school/grupo-5-2026-2/tema)
+Esse projeto foi pensado e criado a partir do tema "Experienciando o Recife: o cidadão e o espaço público em um mundo figital", proposto na disciplina de Projetos. Foi desenvolvido por alunos e alunas do 1° período de Ciência da Computação e Design da CESAR School. Visite o nosso site: [Recimap](https://sites.google.com/cesar.school/grupo-5-2026-2/home)
 
 ## Integrantes
 
